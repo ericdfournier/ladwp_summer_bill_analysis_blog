@@ -2,7 +2,7 @@
 
 A standalone, self-contained data acquisition, climatological processing, residential electricity bill decomposition, and visualization pipeline analyzing the August–October 2026 Los Angeles extreme heat event and its impacts on LADWP Schedule R-1A customer bills.
 
-This repository operates completely independently of any local PostgreSQL database or external project directories. All daily 4 km PRISM meteorological observations (1950–2026) are retrieved directly from the public NOAA Regional Climate Centers Applied Climate Information System (ACIS) API and cached locally as NetCDF.
+All daily 4 km PRISM meteorological observations (1950–2026) are retrieved directly from the public NOAA Regional Climate Centers Applied Climate Information System (ACIS) API and cached locally as NetCDF.
 
 ---
 
