@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ladwp-summer-bill-analysis"
+version = "1.0.0"
+description = "Self-contained climate data acquisition, processing, billing decomposition, and visualization pipeline for the August-October 2026 Los Angeles extreme heat and LADWP residential electricity bill analysis."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Eric D. Fournier, Ph.D." },
+    { name = "UCLA California Center for Sustainable Communities" },
+]
+dependencies = [
+    "certifi>=2024.0.0",
+    "geopandas>=1.0.0",
+    "matplotlib>=3.8.0",
+    "netCDF4>=1.7.0",
+    "numpy>=1.26.0",
+    "pandas>=2.0.0",
+    "Pillow>=10.0.0",
+    "shapely>=2.0.0",
+    "xarray>=2024.1.0",
+]
+
+[project.scripts]
+ladwp-bill-analysis = "ladwp_summer_bill_analysis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

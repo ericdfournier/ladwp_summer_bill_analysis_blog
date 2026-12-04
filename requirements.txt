@@ -1,0 +1,9 @@
+certifi>=2024.0.0
+geopandas>=1.0.0
+matplotlib>=3.8.0
+netCDF4>=1.7.0
+numpy>=1.26.0
+pandas>=2.0.0
+Pillow>=10.0.0
+shapely>=2.0.0
+xarray>=2024.1.0
