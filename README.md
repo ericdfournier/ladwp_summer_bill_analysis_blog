@@ -144,8 +144,4 @@ ladwp-bill-analysis plot --figures timeline spatial billing --theme dark --dpi 3
 - **Meteorological Observations**: Oregon State University PRISM Climate Group 4 km (2.5-arcmin) daily gridded maximum (`maxt`) and minimum (`mint`) air temperatures accessed via the NOAA RCC-ACIS GridData API (`grid=1`).
 - **Degree-Day Formulation**: Daily mean temperature $`T_{\text{mean}} = (T_{\max} + T_{\min}) / 2`$, with $`CDD_{65} = \max(0, T_{\text{mean}} - 65^\circ\text{F})`$.
 - **Climatological Baselines**: 1981–2010 WMO normal and 1991–2020 NOAA/NWS official modern normal; empirical recurrence intervals follow the Weibull plotting position $`T = (N + 1) / \text{rank}`$.
-- **Billing Decomposition**: Evaluates LADWP Schedule R-1A Summer 2025 vs. Summer 2026 pro-rated single-month bills via:
-
-  ```math
-  \Delta\text{Bill} = \Delta\text{Bill}_{\text{rate}} + \Delta\text{Bill}_{\text{volume}} + \Delta\text{Bill}_{\text{tier-interaction}}
-  ```
+- **Billing Decomposition**: Evaluates LADWP Schedule R-1A Summer 2025 vs. Summer 2026 pro-rated single-month bills via $`\Delta\text{Bill} = \Delta\text{Bill}_{\text{rate}} + \Delta\text{Bill}_{\text{volume}} + \Delta\text{Bill}_{\text{tier-interaction}}`$.
